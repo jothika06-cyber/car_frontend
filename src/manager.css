@@ -1,0 +1,133 @@
+.manager-login-page, .manager-page {
+  min-height: 100vh;
+  background: #0c0918;
+  color: #f1edf7;
+}
+
+.manager-login-page { display: grid; place-items: center; padding: 30px; }
+.manager-back-link { display: inline-flex; align-items: center; gap: 8px; color: #b8b1c8; font-size: 12px; }
+.manager-login-page > .manager-back-link { position: absolute; top: 30px; left: 6%; }
+.manager-login-card { width: min(100%, 420px); padding: 38px; background: #151124; border: 1px solid #302747; box-shadow: 0 24px 70px rgba(0,0,0,.3); }
+.manager-mark { width: 44px; height: 44px; margin-bottom: 25px; display: grid; place-items: center; color: #e4bf70; background: #28203e; }
+.manager-kicker { display: block; color: #c5a6ff; font-size: 9px; font-weight: 700; letter-spacing: 1.8px; }
+.manager-login-card h1, .manager-heading h1 { margin: 10px 0 8px; font: 600 31px/1.2 'Manrope', sans-serif; letter-spacing: -1.3px; }
+.manager-login-card > p, .manager-heading p { margin: 0; color: #aaa3ba; font-size: 12px; line-height: 1.7; }
+.manager-login-card > label { display: flex; flex-direction: column; gap: 7px; margin-top: 21px; color: #d4cde0; font-size: 11px; }
+.manager-login-card input, .manager-car-form input, .manager-car-form select { width: 100%; min-height: 42px; padding: 10px 12px; border: 1px solid #3a304e; border-radius: 0; outline: 0; color: #f1edf7; background: #100d20; font-size: 12px; }
+.manager-login-card input:focus, .manager-car-form input:focus, .manager-car-form select:focus { border-color: #a187f3; }
+.manager-primary-button, .manager-secondary-button { min-height: 36px; padding: 9px 13px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid transparent; font: 600 11px 'DM Sans', sans-serif; cursor: pointer; }
+.manager-primary-button { color: #fff; background: linear-gradient(110deg, #7954de, #5e3cc0); }
+.manager-primary-button:hover { background: linear-gradient(110deg, #906ef0, #714fd1); }
+.manager-primary-button:disabled { cursor: wait; opacity: .65; }
+.manager-secondary-button { color: #d0c9de; background: transparent; border-color: #483d5e; }
+.manager-secondary-button:hover { background: #211a36; }
+.manager-login-card > .manager-primary-button { width: 100%; min-height: 45px; margin-top: 25px; }
+
+.manager-header { min-height: 72px; padding: 0 6%; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #241d39; background: #100d20; }
+.manager-brand { display: flex; align-items: center; gap: 9px; font: 800 22px 'Manrope', sans-serif; letter-spacing: -1px; }
+.manager-brand > span:nth-child(2) { margin-left: -9px; color: #e4bf70; }
+.manager-brand small { margin-left: 7px; padding-left: 13px; border-left: 1px solid #403450; color: #aaa3ba; font: 600 8px 'DM Sans', sans-serif; letter-spacing: 1.4px; }
+.manager-header-actions { display: flex; align-items: center; gap: 10px; color: #aaa3ba; font-size: 10px; }
+.manager-header-actions strong { color: #f1edf7; }
+.manager-header-actions .manager-secondary-button { min-height: 33px; padding: 7px 10px; }
+.manager-content { width: min(1180px, 90%); margin: 0 auto; padding: 48px 0 70px; }
+.manager-heading { display: flex; align-items: end; justify-content: space-between; margin-bottom: 26px; }
+.manager-heading h1 { font-size: 34px; }
+.manager-heading .manager-back-link { margin-bottom: 8px; }
+.manager-alert { margin: 0 0 18px; padding: 12px 14px; font-size: 11px; line-height: 1.6; }
+.manager-alert-error { color: #ffb2bb; border: 1px solid #75404d; background: #321e2d; }
+.manager-alert-success { color: #c8e6b9; border: 1px solid #46644b; background: #1d3027; }
+.manager-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 23px; }
+.manager-stats article { min-height: 142px; padding: 18px; display: grid; grid-template-columns: 34px 1fr; grid-template-rows: auto 1fr auto; align-items: center; column-gap: 11px; background: #151124; border: 1px solid #29213b; }
+.manager-stat-icon { width: 32px; height: 32px; display: grid; place-items: center; color: #e4bf70; background: #28203e; }
+.manager-stats article > span:nth-child(2) { color: #aaa3ba; font-size: 10px; }
+.manager-stats article strong { grid-column: 1 / -1; align-self: center; margin: 9px 0; font: 600 28px 'Manrope', sans-serif; letter-spacing: -.7px; }
+.manager-stats article small { grid-column: 1 / -1; color: #9189a2; font-size: 9px; }
+.manager-sales-panel { margin-bottom: 23px; padding: 23px 24px 12px; background: #151124; border: 1px solid #29213b; }
+.manager-sales-heading { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+.manager-sales-heading h2 { margin: 7px 0 5px; font: 600 17px 'Manrope', sans-serif; }
+.manager-sales-heading p { margin: 0; color: #aaa3ba; font-size: 10px; }
+.manager-sales-total { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+.manager-sales-total strong { color: #f1edf7; font: 600 22px 'Manrope', sans-serif; }
+.manager-sales-total small { color: #9189a2; font-size: 9px; }
+.manager-sales-chart { display: block; width: 100%; height: auto; margin-top: 14px; overflow: visible; }
+.manager-chart-grid { stroke: #332a46; stroke-width: 1; }
+.manager-chart-axis-label, .manager-chart-month { fill: #9189a2; font: 10px 'DM Sans', sans-serif; }
+.manager-chart-month { fill: #c0b8cf; font-size: 11px; }
+.manager-chart-line { fill: none; stroke: #a187f3; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.manager-chart-point { fill: #171328; stroke: #e4bf70; stroke-width: 2.5; }
+.manager-panel { background: #151124; border: 1px solid #29213b; }
+.manager-tabs { min-height: 54px; padding: 0 20px; display: flex; gap: 25px; border-bottom: 1px solid #332a46; }
+.manager-tab { position: relative; display: flex; align-items: center; gap: 8px; padding: 0; border: 0; color: #aaa3ba; background: transparent; font: 500 11px 'DM Sans', sans-serif; cursor: pointer; }
+.manager-tab.active { color: #f1edf7; }
+.manager-tab.active::after { position: absolute; right: 0; bottom: -1px; left: 0; height: 2px; content: ''; background: #e4bf70; }
+.manager-tab span { padding: 3px 6px; color: #d9caef; background: #302448; font-size: 9px; }
+.manager-table-wrap { width: 100%; overflow-x: auto; }
+.manager-table { width: 100%; border-collapse: collapse; text-align: left; white-space: nowrap; }
+.manager-table th { padding: 13px 16px; color: #9189a2; background: #110e1f; font-size: 8px; font-weight: 600; letter-spacing: .8px; text-transform: uppercase; }
+.manager-table td { padding: 15px 16px; border-top: 1px solid #292238; color: #e7e0f0; font-size: 10px; }
+.manager-table td small { display: block; margin-top: 5px; color: #9189a2; font-size: 9px; }
+.booking-status { display: inline-flex; padding: 5px 8px; font-size: 8px; font-weight: 600; text-transform: capitalize; }
+.status-pending { color: #f0d58e; background: #3a3023; }
+.status-confirmed { color: #c5e3b6; background: #243529; }
+.status-cancelled { color: #f0aab6; background: #39232f; }
+.manager-actions { display: flex; align-items: center; gap: 7px; }
+.manager-actions button { min-height: 27px; padding: 5px 8px; border: 1px solid transparent; font: 600 9px 'DM Sans', sans-serif; cursor: pointer; }
+.manager-action-confirm { color: #c5e3b6; background: #243529; border-color: #3a5942 !important; }
+.manager-action-cancel { color: #f0aab6; background: #39232f; border-color: #67404e !important; }
+.manager-icon-danger { display: grid; place-items: center; color: #f0aab6; background: transparent; border-color: #67404e !important; }
+.manager-empty { padding: 35px !important; color: #aaa3ba !important; text-align: center; }
+.manager-section-title { padding: 19px 20px 15px; display: flex; align-items: center; justify-content: space-between; }
+.manager-section-title h2 { margin: 0 0 5px; font: 600 15px 'Manrope', sans-serif; }
+.manager-section-title p { margin: 0; color: #aaa3ba; font-size: 10px; }
+.manager-add-button { min-height: 34px; }
+.manager-loading { display: flex; justify-content: center; align-items: center; gap: 10px; padding: 45px; color: #aaa3ba; font-size: 11px; }
+.manager-modal-backdrop { position: fixed; z-index: 20; inset: 0; padding: 20px; display: grid; place-items: center; background: rgba(5,3,12,.78); backdrop-filter: blur(3px); }
+.manager-car-form { position: relative; width: min(100%, 610px); max-height: calc(100vh - 40px); overflow-y: auto; padding: 30px; background: #171328; border: 1px solid #3a2d55; box-shadow: 0 22px 80px rgba(0,0,0,.55); }
+.manager-car-form h2 { margin: 8px 0 22px; font: 600 23px 'Manrope', sans-serif; }
+.manager-modal-close { position: absolute; top: 21px; right: 21px; width: 31px; height: 31px; display: grid; place-items: center; color: #f1edf7; background: #28203e; border: 0; cursor: pointer; }
+.manager-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.manager-form-grid > label { display: flex; flex-direction: column; gap: 7px; color: #c7bfd5; font-size: 10px; }
+.manager-form-grid .manager-field-wide { grid-column: 1 / -1; }
+.manager-car-form input[type="checkbox"] { width: 16px; min-height: 16px; accent-color: #7954de; }
+.manager-form-grid .manager-checkbox { flex-direction: row; align-items: center; }
+.manager-form-actions { display: flex; justify-content: flex-end; gap: 9px; margin-top: 23px; }
+.booking-error { margin: 9px 0; padding: 10px; color: #ffc1c8; background: #39232f; font-size: 10px; }
+
+@media (max-width: 760px) {
+  .manager-header { padding: 0 5%; }
+  .manager-content { width: 92%; padding-top: 34px; }
+  .manager-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .manager-login-page { padding: 18px; }
+  .manager-login-page > .manager-back-link { top: 20px; left: 20px; }
+  .manager-login-card { padding: 27px 22px; }
+  .manager-header { min-height: 63px; }
+  .manager-brand { font-size: 18px; }
+  .manager-brand .brand-mark { width: 19px; height: 19px; }
+  .manager-brand small { margin-left: 1px; padding-left: 8px; font-size: 7px; }
+  .manager-header-actions { gap: 6px; }
+  .manager-header-actions > span { display: none; }
+  .manager-header-actions .manager-secondary-button { padding: 6px; font-size: 0; }
+  .manager-header-actions .manager-secondary-button svg { width: 16px; height: 16px; }
+  .manager-heading { align-items: flex-start; flex-direction: column; gap: 14px; }
+  .manager-heading h1 { font-size: 27px; }
+  .manager-stats { gap: 9px; }
+  .manager-stats article { min-height: 126px; padding: 13px; }
+  .manager-stats article strong { font-size: 23px; }
+  .manager-sales-panel { padding: 18px 13px 9px; }
+  .manager-sales-heading h2 { font-size: 15px; }
+  .manager-sales-heading p { max-width: 220px; line-height: 1.5; }
+  .manager-sales-total strong { font-size: 17px; }
+  .manager-chart-axis-label { font-size: 9px; }
+  .manager-chart-month { font-size: 10px; }
+  .manager-tabs { padding: 0 14px; }
+  .manager-table th, .manager-table td { padding: 12px; }
+  .manager-section-title { align-items: flex-start; gap: 12px; padding: 16px 13px; }
+  .manager-section-title p { max-width: 200px; line-height: 1.5; }
+  .manager-add-button { flex-shrink: 0; padding: 8px; font-size: 0; }
+  .manager-add-button svg { width: 17px; height: 17px; }
+  .manager-car-form { padding: 24px 19px; }
+  .manager-form-grid { gap: 12px 9px; }
+}
